@@ -25,5 +25,7 @@ $ [sudo] python setup.py install
 ```
 
 ### Install From binstar (Conda): https://conda.binstar.org/peter/linux-64
-To use a package from this index either "conda install package" (get conda) or download, unpack and "conda install" it. Browse all packages or use the search box above. 
-
+To use a package from this index either "conda install package" (get conda) 
+```
+$ conda install ta-lib
+```
