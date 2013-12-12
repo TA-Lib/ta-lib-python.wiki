@@ -26,8 +26,14 @@ $ [sudo] python setup.py install
 
 ### Install From binstar (Conda): https://conda.binstar.org/peter/linux-64
 add the Channel to your: .condarc file 
-channels
+```
+channels:
+#   defaults channels
+  - http://repo.continuum.io/pkgs/free
+  - http://repo.continuum.io/pkgs/pro
+#   customary channels
   - http://conda.binstar.org/peter
+```
 ```
 $ conda install ta-lib
 ```
