@@ -24,7 +24,7 @@ cd ta-lib
 $ [sudo] python setup.py install
 ```
 
-### Install From binstar (Conda): https://conda.binstar.org/peter/linux-64
+### for Python3: Install From binstar (Conda): https://conda.binstar.org/peter/linux-64   
 add the Channel to your: .condarc file 
 ```
 channels:
