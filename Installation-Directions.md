@@ -28,11 +28,8 @@ $ [sudo] python setup.py install
 add the Channel to your: .condarc file 
 ```
 channels:
-#   defaults channels
-  - http://repo.continuum.io/pkgs/free
-  - http://repo.continuum.io/pkgs/pro
-#   customary channels
   - http://conda.binstar.org/peter
+  - defaults
 ```
 ```
 $ conda install ta-lib
