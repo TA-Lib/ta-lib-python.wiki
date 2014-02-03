@@ -13,6 +13,12 @@ Simply rerun ``make -jX`` followed by ``[sudo] make install`` and it will work a
 ### Install From PyPI:
 
 ```
+#For debian
+apt-get install build-essential python-pip python-dev python-stsci.distutils
+
+
+$ easy_install numpy
+$ easy_install Cython
 $ easy_install TA-Lib
 ```
 
