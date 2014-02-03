@@ -23,14 +23,3 @@ git clone git://github.com/mrjbq7/ta-lib.git
 cd ta-lib
 $ [sudo] python setup.py install
 ```
-
-### for Python3: Install From binstar (Conda): https://conda.binstar.org/peter/linux-64   
-add the Channel to your: .condarc file 
-```
-channels:
-  - http://conda.binstar.org/peter
-  - defaults
-```
-```
-$ conda install ta-lib
-```
