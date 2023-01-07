@@ -3,7 +3,7 @@ Cython >=0.18
 TA-Lib >=0.4:  
 > [OSX] brew install ta-lib  
 > [Linux] [download](http://prdownloads.sourceforge.net/ta-lib/ta-lib-0.4.0-src.tar.gz), untar, ./configure, make, [sudo] make install  
-> [Windows] [download](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip) and unzip to "C:\ta-lib"  
+> [Windows] [download](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip) and unzip to "C:\ta-lib"  
 Note:
 ```
 If you build ``TA-Lib`` manually using ``make -jX``, the build will fail but it's OK!
